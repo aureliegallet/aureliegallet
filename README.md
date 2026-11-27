@@ -8,8 +8,8 @@ class AurelieGallet:
     def __init__(self):
         self.role = "Student at McGill"
         self.location = "Montréal"
-        self.interests = ["Deep Learning", "Explainable and Responsible AI"]
-        self.side_projects = ["LLM_Sycophancy", "Dark_Clause_Detector"]
+        self.interests = ["AI Safety and Loss of Control", "Explainable and Responsible AI"]
+        self.side_projects = ["Dark_Clause_Detector"]
     
     def greet(self):
         all_interests = ", ".join(self.interests)
@@ -24,8 +24,8 @@ class AurelieGallet:
 
 🧠 **Projects** 
 - 💬 I'm currently working on a tool to detect dangerous/harmful clauses in legal contracts.
-- 🌱 I’m currently learning about Machine Learning, Reinforcement Learning, and Natural Language Processing
-- 🩻 Most recent project was about teaching LLMs to stick to their persona while resisting sycophantic drift
+- 🌱 I’m learning about AI Ethics, AI Safety, and Data Science
+- ⚙️ Most recent project was about evaluating generated verdicts and advice regarding social interactions given different user memories to evaluate the impact of user persona on sycophantic tendencies 
 
 - Any discrepancies may be related to my GitHub username change on December 17th 2024. Please contact me if needed.
 
