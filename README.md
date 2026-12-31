@@ -34,16 +34,16 @@ class AurelieGallet:
 [![GitHub aureliegallet](https://img.shields.io/github/followers/aureliegallet?label=follow&style=social)](https://github.com/aureliegallet)
 
 <!--START_SECTION:waka-->
-📅 **I'm Most Productive on Wednesday** 
+📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   293 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.93 % 
-Tuesday                  320 commits         █████░░░░░░░░░░░░░░░░░░░░   19.58 % 
-Wednesday                348 commits         █████░░░░░░░░░░░░░░░░░░░░   21.30 % 
-Thursday                 206 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.61 % 
-Friday                   183 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.20 % 
-Saturday                 109 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.67 % 
-Sunday                   175 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.71 % 
+Monday                   267 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.70 % 
+Tuesday                  323 commits         █████░░░░░░░░░░░░░░░░░░░░   20.20 % 
+Wednesday                321 commits         █████░░░░░░░░░░░░░░░░░░░░   20.08 % 
+Thursday                 219 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.70 % 
+Friday                   192 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.01 % 
+Saturday                 110 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.88 % 
+Sunday                   167 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.44 % 
 ```
 
 
@@ -51,11 +51,7 @@ Sunday                   175 commits         ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Python                   20 hrs 47 mins      ██████████████████████░░░   87.04 % 
-Text                     1 hr 45 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.35 % 
-Markdown                 34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.39 % 
-CSV                      26 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.82 % 
-JSON                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
+No Activity Tracked This Week
 ```
 
 **I Mostly Code in Python** 
